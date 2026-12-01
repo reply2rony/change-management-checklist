@@ -1,0 +1,15 @@
+check_id,change,category,priority,status,owner,due_date,note
+C01,Record the change request with a business reason,Request,High,Done,Sample owner - IT lead,2026-10-20,Sample item - no request number no work
+C02,Assess the impact on services and users,Assessment,High,Done,Sample owner - IT lead,2026-10-22,Sample item - list every affected service
+C03,Assess the risk and write a back-out plan,Assessment,High,In progress,Sample owner - IT lead,2026-11-25,Sample item - back-out must be tested not assumed
+C04,Get approval from the change advisory board,Approval,High,In progress,Sample owner - IT lead,2026-11-27,Sample item - emergency changes use the fast-track path
+C05,Schedule the change in an agreed window,Implementation,Medium,Done,Sample owner - IT lead,2026-10-28,Sample item - avoid month-end and busy hours
+C06,Notify affected users before the change,Implementation,Medium,In progress,Sample owner - IT lead,2026-11-24,Sample item - say what changes and when
+C07,Take a backup or snapshot before starting,Implementation,High,Not started,Sample owner - IT lead,2026-11-26,Sample item - snapshot before every change
+C08,Carry out the change step by step,Implementation,High,Done,Sample owner - IT lead,2026-11-02,Sample item - follow the written steps in order
+C09,Test the service after the change,Review,High,In progress,Sample owner - IT lead,2026-11-28,Sample item - test what users actually do
+C10,Confirm the back-out plan still works,Review,Medium,Not started,Sample owner - IT lead,2026-12-02,Sample item - check the back-out before closing
+C11,Close the change record with the outcome,Review,Medium,Done,Sample owner - IT lead,2026-11-06,Sample item - record what actually happened
+C12,Review failed changes in the next team meeting,Review,Low,Done,Sample owner - IT lead,2026-11-10,Sample item - one lesson per failed change
+C13,Update the service documents after a change,Implementation,Low,Not started,Sample owner - IT lead,2026-12-08,Sample item - documents age fast after changes
+C14,Check the change log against the audit trail,Approval,Medium,Not started,Sample owner - IT lead,2026-12-12,Sample item - every change must leave a record
